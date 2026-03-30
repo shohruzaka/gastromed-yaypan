@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://gastromed-yaypan.uz/sitemap.xml
+
+# Crawl-delay (optional — remove if not needed)
+Crawl-delay: 1
+
+# Block access to source maps or build artifacts if added later
+Disallow: /*.map$
